@@ -1,7 +1,7 @@
 ## Before you begin
 
- - Your **Ledger Nano S** device is [initialized](https://support.ledgerwallet.com/hc/en-us/articles/360000613793) and has the [latest firmware](https://support.ledgerwallet.com/hc/en-us/articles/360002731113-Update-Ledger-Nano-S-firmware).
- - [Ledger Live](https://www.ledger.com/ledger-live) is installed and ready to use.
+ - Your **Ledger Nano S** device is [initialized](https://support.ledgerwallet.com/hc/en-us/articles/360000613793) and has the [latest firmware](https://support.ledgerwallet.com/hc/en-us/articles/360002731113-Update-Ledger-Nano-S-firmware)
+ - [Ledger Live](https://www.ledger.com/ledger-live) is installed and ready to use
  - Your Nano S device is connected to the computer.
 
 ## Install the Elrond app on your Nano S device
