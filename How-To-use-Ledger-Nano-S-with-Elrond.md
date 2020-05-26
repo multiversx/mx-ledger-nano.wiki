@@ -13,5 +13,23 @@
 1. On the device, you will see the message _Processing..._
 1. Soon, the app installation is confirmed.
 
-## Use your Nano S device with the TestApp
+## Use your Nano S device with the CLI TestApp
+
+1. Download the companion **TestApp** from [this page](https://github.com/ElrondNetwork/ledger-elrond/releases/latest)
+1. If you are using Linux or MacOS, mark the _TestApp_ as executable by running `chmod +x ./ElrondTestApp*` in a terminal
+1. Connect your device to the computer and unlock it
+1. Open the Elrond app on the device
+1. Open the CLI TestApp in a terminal
+1. You will be prompted to confirm your address on the device
+1. After confirmation, your ERD balance will be displayed on the TestApp.
+
+## Sign Elrond transactions through your Nano S device
+
+1. After confirming your address on the device, you are asked to perform a transaction
+1. First, enter the destination address, that is, the Elrond address of the recipient
+1. Afterwards, enter the amount of ERD to send
+1. You will be prompted to confirm the details of the transaction on the device
+1. After checking the displayed details, select **Sign transaction** on the device
+1. The CLI TestApp will receive the signature and issue the transaction to the blockchain.
+1. A transaction identifier is displayed within the TestApp.
 
