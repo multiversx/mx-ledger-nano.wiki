@@ -34,4 +34,4 @@
 
 ## Further Developments
 
-In the near future, the **CLI TestApp** will be replaced by a companion app with more features. Furthermore, signing transactions through your Ledger device will be supported directly from the [Elrond Web Wallet](wallet.elrond.com).
+In the near future, the **CLI TestApp** will be replaced by a companion app with more features. Furthermore, signing transactions through your Ledger device will be supported directly from the [Elrond Web Wallet](https://wallet.elrond.com).
