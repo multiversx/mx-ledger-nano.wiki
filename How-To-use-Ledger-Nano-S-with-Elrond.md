@@ -7,7 +7,7 @@
 ## Install the Elrond app on your Nano S device
 
 1. In Ledger Liver, open the Manager
-1. On the device, permit Manager's access
+1. On the device, confirm (allow) interaction with the Manager
 1. In Ledger Live, search for Elrond in the app catalog
 1. In Ledger Live, click the Install button for the Elrond app
 1. On the device, you will see the message _Processing..._
