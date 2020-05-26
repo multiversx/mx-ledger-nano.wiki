@@ -8,7 +8,7 @@
 
 1. In Ledger Liver, open the Manager
 1. On the device, confirm (allow) interaction with the Manager
-1. In Ledger Live, search for Elrond in the app catalog and click on _Install_
+1. In Ledger Live, find Elrond in the app catalog and choose _Install_
 1. On the device, you will see the message _Processing..._
 1. Soon, the app installation is confirmed.
 
