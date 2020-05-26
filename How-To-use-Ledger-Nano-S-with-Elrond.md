@@ -9,7 +9,7 @@
 1. In Ledger Liver, open the Manager
 1. On the device, confirm (allow) interaction with the Manager
 1. In Ledger Live, find Elrond in the app catalog and choose _Install_
-1. On the device, you will see the message _Processing..._
+1. On the device, you see the message _Processing..._
 1. Soon, the app installation is confirmed.
 
 ## Use your Nano S device with the CLI TestApp
@@ -19,18 +19,18 @@
 1. Connect your device to the computer and unlock it
 1. Open the Elrond app on the device
 1. Open the CLI TestApp in a terminal
-1. You will be prompted to confirm your Elrond address on the device
-1. After confirmation, your ERD balance will be displayed in the TestApp.
+1. You are prompted to confirm your Elrond address on the device
+1. After confirmation, your ERD balance is displayed in the TestApp.
 
 ## Sign Elrond transactions through your Nano S device
 
-1. After confirming your address on the device, you are asked to perform a transaction
+1. After confirming your address on the device, you are asked to initiate a transaction
 1. First, enter the destination address, that is, the Elrond address of the recipient
 1. Afterwards, enter the amount of ERD to send
-1. You will be prompted to confirm the details of the transaction on the device
+1. You are prompted to confirm the details of the transaction on the device
 1. After checking the displayed details, select **Sign transaction** on the device
-1. The CLI TestApp will receive the signature and issue the transaction to the blockchain
-1. A transaction identifier is displayed within the TestApp.
+1. The CLI TestApp receives the signature and issues the transaction to the blockchain
+1. A transaction identifier is displayed in the TestApp.
 
 ## Further Developments
 
