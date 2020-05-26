@@ -30,6 +30,9 @@
 1. Afterwards, enter the amount of ERD to send
 1. You will be prompted to confirm the details of the transaction on the device
 1. After checking the displayed details, select **Sign transaction** on the device
-1. The CLI TestApp will receive the signature and issue the transaction to the blockchain.
+1. The CLI TestApp will receive the signature and issue the transaction to the blockchain
 1. A transaction identifier is displayed within the TestApp.
 
+## Further Developments
+
+In the near future, the **CLI TestApp** will be replaced by a companion app with more features. Furthermore, signing transactions from your Ledger device will be supported directly from the Elrond Web Wallet.
