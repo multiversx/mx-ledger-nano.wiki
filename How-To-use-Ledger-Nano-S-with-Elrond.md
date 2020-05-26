@@ -1,3 +1,5 @@
+A **Ledger Nano S** is a hardware wallet, which is a very secure storage for private keys. **Ledger Nano S** also enables one to sign blockchain transactions.
+
 ## Before you begin
 
  - Your **Ledger Nano S** device is [initialized](https://support.ledgerwallet.com/hc/en-us/articles/360000613793) and has the [latest firmware](https://support.ledgerwallet.com/hc/en-us/articles/360002731113-Update-Ledger-Nano-S-firmware)
