@@ -1,4 +1,4 @@
-A **Ledger Nano S** is a hardware wallet, which is a very secure storage for private keys. **Ledger Nano S** also enables one to sign blockchain transactions.
+A **Ledger Nano S** is a hardware wallet, which is a very secure storage for private keys. **Ledger Nano S** also enables it's owner to sign blockchain transactions.
 
 ## Before you begin
 
