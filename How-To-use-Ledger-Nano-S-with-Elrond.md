@@ -19,7 +19,7 @@
 1. Connect your device to the computer and unlock it
 1. Open the Elrond app on the device
 1. Open the CLI TestApp in a terminal
-1. You will be prompted to confirm your address on the device
+1. You will be prompted to confirm your Elrond address on the device
 1. After confirmation, your ERD balance will be displayed on the TestApp.
 
 ## Sign Elrond transactions through your Nano S device
