@@ -1,1 +1,1 @@
-Welcome to the ledger-elrond wiki!
+Welcome to the mx-ledger-nano wiki!
